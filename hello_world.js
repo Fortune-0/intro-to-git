@@ -1,3 +1,1 @@
-console.log("hello world, this is from terminal");
-
-console.log("This file was cloned from git");
+console.log(this is from a branch)
